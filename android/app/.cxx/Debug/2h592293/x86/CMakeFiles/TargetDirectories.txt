@@ -1,0 +1,2 @@
+/Users/eapple/rock-main/android/app/.cxx/Debug/2h592293/x86/CMakeFiles/edit_cache.dir
+/Users/eapple/rock-main/android/app/.cxx/Debug/2h592293/x86/CMakeFiles/rebuild_cache.dir
